@@ -1,0 +1,11 @@
+{
+  "id": "bird-sync",
+  "name": "Bird Sync",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Sync Twitter/X bookmarks to your vault using the bird CLI",
+  "author": "teemulinna",
+  "authorUrl": "https://github.com/teemulinna",
+  "fundingUrl": "",
+  "isDesktopOnly": true
+}
